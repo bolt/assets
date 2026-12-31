@@ -2,11 +2,11 @@
   "entrypoints": {
     "bolt": {
       "css": [
-        "/assets/52.css",
+        "/assets/905.css",
         "/assets/bolt.css"
       ],
       "js": [
-        "/assets/52.js",
+        "/assets/905.js",
         "/assets/bolt.js"
       ]
     },
